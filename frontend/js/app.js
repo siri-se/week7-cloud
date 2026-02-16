@@ -3,7 +3,7 @@
 // ENGSE207 - Week 6 Docker Version
 // ============================================
 
-const API_BASE = 'https://engse207-task-board-production.up.railway.app/api';
+const API_BASE = 'https://taskboard-api-production-f836.up.railway.app/api';
 
 // ============================================
 // API Functions
